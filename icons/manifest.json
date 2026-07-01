@@ -1,0 +1,32 @@
+{
+  "icons": [
+    {
+      "name": "ecocash",
+      "title": "EcoCash",
+      "category": "mobile-money",
+      "file": "ecocash.svg",
+      "tags": ["mobile money", "zimbabwe", "payments"]
+    },
+    {
+      "name": "onemoney",
+      "title": "OneMoney",
+      "category": "mobile-money",
+      "file": "onemoney.svg",
+      "tags": ["mobile money", "zimbabwe", "payments"]
+    },
+    {
+      "name": "zim-flag",
+      "title": "Zimbabwe Flag",
+      "category": "culture",
+      "file": "zim-flag.svg",
+      "tags": ["flag", "national", "zimbabwe"]
+    },
+    {
+      "name": "zimbabwe-bird",
+      "title": "Zimbabwe Bird",
+      "category": "culture",
+      "file": "zimbabwe-bird.svg",
+      "tags": ["national symbol", "bird", "heritage"]
+    }
+  ]
+}

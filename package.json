@@ -1,0 +1,15 @@
+{
+  "name": "zim-icons",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source Zimbabwe icon ecosystem for modern web and mobile applications.",
+  "workspaces": [
+    "packages/*",
+    "website"
+  ],
+  "scripts": {
+    "validate:icons": "node ./scripts/validate-icons.mjs",
+    "generate:react": "node ./scripts/generate-react.mjs",
+    "test": "npm run validate:icons"
+  }
+}
