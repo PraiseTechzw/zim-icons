@@ -14,14 +14,15 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 const files = fs.readdirSync(svgDir).filter((file) => file.endsWith('.svg'));
 
 for (const icon of manifest.icons) {
-  const filePath = path.join(svgDir, icon.file);
-  if (!files.includes(icon.file)) {
-    console.error(`Missing SVG: ${icon.file}`);
+  const iconFile = icon.file ?? `${icon.name}.svg`;
+  const filePath = path.join(svgDir, iconFile);
+  if (!files.includes(iconFile)) {
+    console.error(`Missing SVG: ${iconFile}`);
     process.exit(1);
   }
   const content = fs.readFileSync(filePath, 'utf8');
   if (!content.includes('<svg')) {
-    console.error(`Invalid SVG content: ${icon.file}`);
+    console.error(`Invalid SVG content: ${iconFile}`);
     process.exit(1);
   }
 }

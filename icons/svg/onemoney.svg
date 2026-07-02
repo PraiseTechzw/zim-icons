@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OneMoney icon">
-  <rect width="64" height="64" rx="12" fill="#1D4ED8"/>
-  <path d="M20 20h10v24H20zM34 20h10v24H34z" fill="#F8FAFC"/>
-  <path d="M20 48h24v-8H20z" fill="#BFDBFE"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OneMoney icon"><rect width="64" height="64" rx="12" fill="#1D4ED8"/><path d="M20 20h10v24H20zM34 20h10v24H34z" fill="#F8FAFC"/><path d="M20 48h24v-8H20z" fill="#BFDBFE"/></svg>

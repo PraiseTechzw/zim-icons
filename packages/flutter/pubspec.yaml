@@ -1,0 +1,9 @@
+name: zim_icons
+version: 0.1.0
+description: Flutter widgets for Zim Icons.
+environment:
+  sdk: ">=3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10

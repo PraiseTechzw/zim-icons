@@ -9,6 +9,7 @@
   ],
   "scripts": {
     "validate:icons": "node ./scripts/validate-icons.mjs",
+    "seed:icons": "node ./scripts/seed-starter-icons.mjs",
     "generate:react": "node ./scripts/generate-react.mjs",
     "test": "npm run validate:icons"
   }

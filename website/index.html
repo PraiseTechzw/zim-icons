@@ -3,23 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zim Icons</title>
-    <style>
-      :root { color-scheme: dark light; font-family: Inter, system-ui, sans-serif; }
-      body { margin: 0; background: #0f172a; color: #f8fafc; }
-      main { max-width: 900px; margin: 0 auto; padding: 4rem 1.5rem; }
-      .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 2rem; }
-      a { color: #60a5fa; }
-    </style>
+    <title>Zim Icons — Zimbabwe's open-source icon library</title>
+    <meta name="description" content="A polished open-source icon ecosystem for Zimbabwean brands, government, culture, tourism, technology, and public services." />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="stylesheet" href="./assets/css/docs.css" />
   </head>
   <body>
-    <main>
-      <section class="card">
-        <h1>Zim Icons</h1>
-        <p>An open-source icon ecosystem for Zimbabwean brands, public services, culture, tourism, and innovation.</p>
-        <p>See the repository documentation and begin contributing with the monorepo structure provided here.</p>
-        <p><a href="../README.md">Read the project overview</a></p>
+    <div class="page">
+      <nav class="topbar">
+        <div class="brand">
+          <div class="brand-mark">Z</div>
+          <span>Zim Icons</span>
+        </div>
+        <div class="nav-links">
+          <a href="#discover">Discover</a>
+          <a href="#categories">Categories</a>
+          <a href="#docs">Docs</a>
+        </div>
+      </nav>
+
+      <div id="hero-root"></div>
+
+      <section class="content" id="discover">
+        <div class="panel" id="categories">
+          <div id="browser-root"></div>
+        </div>
       </section>
-    </main>
+
+      <section class="content" id="docs">
+        <div id="docs-root"></div>
+      </section>
+
+      <footer>
+        <span>Crafted for Zimbabwe. Ready for the world.</span>
+        <span>MIT licensed • open source</span>
+      </footer>
+    </div>
+
+    <script src="./assets/js/data.js"></script>
+    <script src="./components/hero-section.js"></script>
+    <script src="./components/icon-browser.js"></script>
+    <script src="./components/docs-section.js"></script>
+    <script src="./assets/js/app.js"></script>
   </body>
 </html>

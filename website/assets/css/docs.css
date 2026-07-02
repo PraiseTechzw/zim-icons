@@ -1,0 +1,102 @@
+:root {
+  --bg: #07111f;
+  --panel: rgba(10, 19, 33, 0.84);
+  --panel-2: rgba(15, 23, 42, 0.92);
+  --text: #f8fafc;
+  --muted: #9fb0c9;
+  --accent: #4f8cff;
+  --border: rgba(255,255,255,0.12);
+}
+
+.docs-shell {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.docs-sidebar,
+.docs-content {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--panel);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.24);
+}
+
+.docs-sidebar {
+  padding: 18px;
+  position: sticky;
+  top: 18px;
+  height: fit-content;
+}
+
+.docs-sidebar h3,
+.docs-content h2,
+.docs-content h3 {
+  margin-top: 0;
+}
+
+.docs-nav {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.docs-nav a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: var(--muted);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid transparent;
+}
+
+.docs-nav a:hover,
+.docs-nav a.active {
+  color: var(--text);
+  border-color: rgba(79, 140, 255, 0.3);
+  background: rgba(79, 140, 255, 0.14);
+}
+
+.docs-content {
+  padding: 22px;
+}
+
+.docs-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.docs-card p,
+.docs-card li {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.docs-code {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  overflow-x: auto;
+  font-family: Consolas, monospace;
+  color: #dbeafe;
+}
+
+@media (max-width: 900px) {
+  .docs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .docs-sidebar {
+    position: static;
+  }
+}
